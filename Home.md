@@ -16,4 +16,4 @@ Please share your Skype ID or other contact details to connect with you. So, I c
  
 Regards,
 Mohan
-Business development consultant
+(sales.mohansingh@gmail.com)
